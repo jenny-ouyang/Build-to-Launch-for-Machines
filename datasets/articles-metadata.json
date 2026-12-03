@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-25",
+  "generated": "2026-12-03",
   "source": "buildtolaunch_knowledge_graph.jsonld",
   "canonical": "https://buildtolaunch.substack.com/",
   "author": "Jenny Ouyang",
-  "total_articles": 274,
+  "total_articles": 278,
   "articles": [
     {
       "title": "Claude Dispatch: The 80% the Demos Don't Show",
@@ -3670,6 +3670,68 @@
         "claude-pricing",
         "ai-news",
         "anthropic-ipo"
+      ]
+    },
+    {
+      "title": "The Best MCPs for VOC Research in Claude (Tested Across 15 Platforms)",
+      "url": "https://buildtolaunch.ai/p/best-mcp-voc-customer-research-claude-guide",
+      "description": "Tested Exa, Tavily, Apify, and Firecrawl across 15 platforms. Platform verdicts, real quotes, free config. Skip the broken Reddit MCPs.",
+      "articleSection": "AI Builders Playbook",
+      "keywords": [
+        "customer-research",
+        "voice-of-customer",
+        "what-customers-say-in-reviews",
+        "customer-words-for-my-sales-page",
+        "what-customers-say-on-reddit",
+        "find-customer-complaints"
+      ]
+    },
+    {
+      "title": "The prompt became the unit of work. FablePool just made it the unit of price.",
+      "url": "https://buildtolaunch.ai/p/fablepool-what-market-pays-for-a-prompt",
+      "description": "FablePool funded exactly one of its projects. The public ledger shows what the market thinks a raw instruction is worth — about a dollar. What that tells builders.",
+      "articleSection": "AI Builders Playbook",
+      "keywords": [
+        "fablepool",
+        "what",
+        "market",
+        "pays",
+        "for",
+        "prompt"
+      ]
+    },
+    {
+      "title": "What All the MCP Terminology Actually Means (And Why It Got So Confusing)",
+      "url": "https://buildtolaunch.ai/p/mcp-terminology-connectors-plugins-apps-explained",
+      "description": "Confused by MCP connectors, plugins, MCP Apps, and A2A? One architecture clarifies all four layers. Plus token costs and what's worth installing.",
+      "articleSection": "AI Builders Playbook",
+      "keywords": [
+        "mcp",
+        "terminology",
+        "connectors",
+        "plugins",
+        "apps",
+        "explained"
+      ]
+    },
+    {
+      "title": "How to Manage Your AI Memory (So It Works Exactly the Way You Want)",
+      "url": "https://buildtolaunch.substack.com/p/how-to-manage-ai-memory",
+      "description": "Your AI keeps old rules because its memory goes stale, repeats itself and outgrows its limit. Fix it in four levels that work in Claude, ChatGPT and more.",
+      "articleSection": "Hands-on AI Technology",
+      "keywords": [
+        "claude",
+        "chatgpt",
+        "ai-memory",
+        "anthropic",
+        "claude-md",
+        "shared-ai-memory",
+        "token-optimization",
+        "context-window",
+        "claude-code",
+        "ai-second-brain",
+        "claude-tips",
+        "codex"
       ]
     }
   ]
