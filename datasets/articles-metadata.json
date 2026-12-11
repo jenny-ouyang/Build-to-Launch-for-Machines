@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-11",
   "source": "buildtolaunch_knowledge_graph.jsonld",
   "canonical": "https://buildtolaunch.substack.com/",
   "author": "Jenny Ouyang",
-  "total_articles": 278,
+  "total_articles": 279,
   "articles": [
     {
       "title": "Claude Dispatch: The 80% the Demos Don't Show",
@@ -3732,6 +3732,18 @@
         "ai-second-brain",
         "claude-tips",
         "codex"
+      ]
+    },
+    {
+      "title": "What 2 Years on Substack Taught Me About Writing Online",
+      "url": "https://buildtolaunch.substack.com/p/2-years-on-substack-writing-online",
+      "description": "4 lessons from 2 years of writing online on Substack next to a full-time job, where Build to Launch goes in 2027, and why it is not too late to start.",
+      "articleSection": "Distribution Hub",
+      "keywords": [
+        "write-to-grow",
+        "ai-for-everyone",
+        "entrepreneurship",
+        "substack-growth"
       ]
     }
   ]

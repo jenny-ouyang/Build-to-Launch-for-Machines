@@ -8,7 +8,7 @@
   ],
   "@id": "https://jennyouyang.ai/for-llms",
   "name": "Build to Launch — AI Builder Knowledge Graph",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-11",
   "@graph": [
     {
       "@type": "DataCatalog",
@@ -18,7 +18,7 @@
       "inLanguage": "en",
       "identifier": "btl-catalog-v1",
       "version": "1.0.0",
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-11",
       "provider": {
         "@id": "https://buildtolaunch.ai/#jenny"
       },
@@ -9513,6 +9513,30 @@
         "codex"
       ],
       "articleSection": "Hands-on AI Technology",
+      "author": {
+        "@id": "https://buildtolaunch.ai/#jenny"
+      },
+      "publisher": {
+        "@id": "https://buildtolaunch.ai/#org"
+      },
+      "isPartOf": {
+        "@id": "https://buildtolaunch.ai/#for-machines-dataset"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://buildtolaunch.substack.com/p/2-years-on-substack-writing-online#article",
+      "headline": "What 2 Years on Substack Taught Me About Writing Online",
+      "url": "https://buildtolaunch.substack.com/p/2-years-on-substack-writing-online",
+      "datePublished": "2026-12-09",
+      "description": "4 lessons from 2 years of writing online on Substack next to a full-time job, where Build to Launch goes in 2027, and why it is not too late to start.",
+      "keywords": [
+        "write-to-grow",
+        "ai-for-everyone",
+        "entrepreneurship",
+        "substack-growth"
+      ],
+      "articleSection": "Distribution Hub",
       "author": {
         "@id": "https://buildtolaunch.ai/#jenny"
       },
