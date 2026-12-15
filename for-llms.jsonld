@@ -8,7 +8,7 @@
   ],
   "@id": "https://jennyouyang.ai/for-llms",
   "name": "Build to Launch — AI Builder Knowledge Graph",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-15",
   "@graph": [
     {
       "@type": "DataCatalog",
@@ -18,7 +18,7 @@
       "inLanguage": "en",
       "identifier": "btl-catalog-v1",
       "version": "1.0.0",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-15",
       "provider": {
         "@id": "https://buildtolaunch.ai/#jenny"
       },
@@ -9535,6 +9535,36 @@
         "ai-for-everyone",
         "entrepreneurship",
         "substack-growth"
+      ],
+      "articleSection": "Distribution Hub",
+      "author": {
+        "@id": "https://buildtolaunch.ai/#jenny"
+      },
+      "publisher": {
+        "@id": "https://buildtolaunch.ai/#org"
+      },
+      "isPartOf": {
+        "@id": "https://buildtolaunch.ai/#for-machines-dataset"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://buildtolaunch.substack.com/p/ai-market-research-examples#article",
+      "headline": "How to Use AI for Market Research: 4 Live Examples With Real Data",
+      "url": "https://buildtolaunch.substack.com/p/ai-market-research-examples",
+      "datePublished": "2026-12-14",
+      "description": "Check demand, competitors, complaints and Domain Rating with Claude and live data tools. Four live examples: a topic, an app idea, Notion and a creator.",
+      "keywords": [
+        "claude",
+        "monthly-ama",
+        "build-to-launch-mcp",
+        "mcp-connectors",
+        "product-market-fit",
+        "competitor-research",
+        "seo-for-ai",
+        "substack-growth",
+        "ai-research-agents",
+        "ai-job-search"
       ],
       "articleSection": "Distribution Hub",
       "author": {

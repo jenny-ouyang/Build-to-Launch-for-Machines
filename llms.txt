@@ -264,6 +264,7 @@ Get your work discovered without gatekeeping.
 - [I Handed My Substack Growth to Claude](https://buildtolaunch.substack.com/p/grow-substack-claude-code-mcp-workflows): Handing the mechanical 80% of Substack growth to Claude through one MCP — eight workflows to digest your inbox, size a niche, study a top creator, draft and schedule notes in your voice, and read what actually converts.
 - [How I Built an SEO System That Tells Me What to Change Next](https://buildtolaunch.substack.com/p/automated-seo-monitoring-claude-ai): Step-by-step guide on an automated SEO monitoring system with Search Console, GA4, Bing, AI prompts, and a weekly report that tells you what to change next.
 - [What 2 Years on Substack Taught Me About Writing Online](https://buildtolaunch.substack.com/p/2-years-on-substack-writing-online): 4 lessons from 2 years of writing online on Substack next to a full-time job, where Build to Launch goes in 2027, and why it is not too late to start.
+- [How to Use AI for Market Research: 4 Live Examples With Real Data](https://buildtolaunch.substack.com/p/ai-market-research-examples): Check demand, competitors, complaints and Domain Rating with Claude and live data tools. Four live examples: a topic, an app idea, Notion and a creator.
 
 ---
 

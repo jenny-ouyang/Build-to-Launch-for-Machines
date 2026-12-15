@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-15",
   "source": "buildtolaunch_knowledge_graph.jsonld",
   "canonical": "https://buildtolaunch.substack.com/",
   "author": "Jenny Ouyang",
-  "total_articles": 279,
+  "total_articles": 280,
   "articles": [
     {
       "title": "Claude Dispatch: The 80% the Demos Don't Show",
@@ -3744,6 +3744,24 @@
         "ai-for-everyone",
         "entrepreneurship",
         "substack-growth"
+      ]
+    },
+    {
+      "title": "How to Use AI for Market Research: 4 Live Examples With Real Data",
+      "url": "https://buildtolaunch.substack.com/p/ai-market-research-examples",
+      "description": "Check demand, competitors, complaints and Domain Rating with Claude and live data tools. Four live examples: a topic, an app idea, Notion and a creator.",
+      "articleSection": "Distribution Hub",
+      "keywords": [
+        "claude",
+        "monthly-ama",
+        "build-to-launch-mcp",
+        "mcp-connectors",
+        "product-market-fit",
+        "competitor-research",
+        "seo-for-ai",
+        "substack-growth",
+        "ai-research-agents",
+        "ai-job-search"
       ]
     }
   ]
