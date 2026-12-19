@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-19",
   "source": "buildtolaunch_knowledge_graph.jsonld",
   "canonical": "https://buildtolaunch.substack.com/",
   "author": "Jenny Ouyang",
-  "total_articles": 280,
+  "total_articles": 281,
   "articles": [
     {
       "title": "Claude Dispatch: The 80% the Demos Don't Show",
@@ -3762,6 +3762,23 @@
         "substack-growth",
         "ai-research-agents",
         "ai-job-search"
+      ]
+    },
+    {
+      "title": "13 Ways to Make AI Your Unfair Advantage",
+      "url": "https://buildtolaunch.substack.com/p/ai-in-2027-predictions",
+      "description": "What AI changes for you in 2027, and 13 ways to make it your unfair advantage in 4 levels, each with a prompt you can copy today.",
+      "articleSection": "Products Built and Shipped",
+      "keywords": [
+        "ai-agents",
+        "ai-memory",
+        "build-to-launch-mcp",
+        "human-in-the-loop",
+        "ai-skills",
+        "ai",
+        "ai-careers",
+        "ai-workflow",
+        "ai-productivity"
       ]
     }
   ]

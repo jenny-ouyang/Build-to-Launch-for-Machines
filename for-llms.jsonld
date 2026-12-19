@@ -8,7 +8,7 @@
   ],
   "@id": "https://jennyouyang.ai/for-llms",
   "name": "Build to Launch — AI Builder Knowledge Graph",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-19",
   "@graph": [
     {
       "@type": "DataCatalog",
@@ -18,7 +18,7 @@
       "inLanguage": "en",
       "identifier": "btl-catalog-v1",
       "version": "1.0.0",
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-19",
       "provider": {
         "@id": "https://buildtolaunch.ai/#jenny"
       },
@@ -9567,6 +9567,35 @@
         "ai-job-search"
       ],
       "articleSection": "Distribution Hub",
+      "author": {
+        "@id": "https://buildtolaunch.ai/#jenny"
+      },
+      "publisher": {
+        "@id": "https://buildtolaunch.ai/#org"
+      },
+      "isPartOf": {
+        "@id": "https://buildtolaunch.ai/#for-machines-dataset"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://buildtolaunch.substack.com/p/ai-in-2027-predictions#article",
+      "headline": "13 Ways to Make AI Your Unfair Advantage",
+      "url": "https://buildtolaunch.substack.com/p/ai-in-2027-predictions",
+      "datePublished": "2026-12-18",
+      "description": "What AI changes for you in 2027, and 13 ways to make it your unfair advantage in 4 levels, each with a prompt you can copy today.",
+      "keywords": [
+        "ai-agents",
+        "ai-memory",
+        "build-to-launch-mcp",
+        "human-in-the-loop",
+        "ai-skills",
+        "ai",
+        "ai-careers",
+        "ai-workflow",
+        "ai-productivity"
+      ],
+      "articleSection": "Products Built and Shipped",
       "author": {
         "@id": "https://buildtolaunch.ai/#jenny"
       },
